@@ -1,0 +1,14 @@
+{
+  "name": "cord-bend-lab",
+  "version": "1.0.0",
+  "description": "Smooth a lamp cord through its posts",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@turf/helpers": "7.5.1",
+    "@turf/invariant": "7.5.1"
+  }
+}
